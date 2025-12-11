@@ -1,0 +1,142 @@
+[
+  {
+    "id": "CRE01",
+    "nome": "Grande Florianópolis",
+    "assessoria_ativa": true,
+    "publico_educacao_especial": 5000,
+    "numero_escolas": 250,
+    "numero_escolas_aee": 180,
+    "numero_estudantes_aee": 3500,
+    "total_participantes": 1200,
+    "assessorias": {
+      "presenciais": 30,
+      "online": 45
+    }
+  },
+  {
+    "id": "CRE02",
+    "nome": "Criciúma",
+    "assessoria_ativa": true,
+    "publico_educacao_especial": 4000,
+    "numero_escolas": 200,
+    "numero_escolas_aee": 150,
+    "numero_estudantes_aee": 2800,
+    "total_participantes": 1000,
+    "assessorias": {
+      "presenciais": 25,
+      "online": 40
+    }
+  },
+  {
+    "id": "CRE03",
+    "nome": "Tubarão",
+    "assessoria_ativa": false,
+    "publico_educacao_especial": 3000,
+    "numero_escolas": 180,
+    "numero_escolas_aee": 100,
+    "numero_estudantes_aee": 1800,
+    "total_participantes": 0,
+    "assessorias": {
+      "presenciais": 0,
+      "online": 0
+    }
+  },
+  {
+    "id": "CRE04",
+    "nome": "Lages",
+    "assessoria_ativa": true,
+    "publico_educacao_especial": 2500,
+    "numero_escolas": 160,
+    "numero_escolas_aee": 110,
+    "numero_estudantes_aee": 1600,
+    "total_participantes": 700,
+    "assessorias": {
+      "presenciais": 20,
+      "online": 30
+    }
+  },
+  {
+    "id": "CRE05",
+    "nome": "Chapecó",
+    "assessoria_ativa": true,
+    "publico_educacao_especial": 4500,
+    "numero_escolas": 220,
+    "numero_escolas_aee": 160,
+    "numero_estudantes_aee": 3200,
+    "total_participantes": 1100,
+    "assessorias": {
+      "presenciais": 28,
+      "online": 42
+    }
+  },
+  {
+    "id": "CRE06",
+    "nome": "Rio do Sul",
+    "assessoria_ativa": false,
+    "publico_educacao_especial": 2000,
+    "numero_escolas": 140,
+    "numero_escolas_aee": 80,
+    "numero_estudantes_aee": 1000,
+    "total_participantes": 0,
+    "assessorias": {
+      "presenciais": 0,
+      "online": 0
+    }
+  },
+  {
+    "id": "CRE07",
+    "nome": "Joinville",
+    "assessoria_ativa": true,
+    "publico_educacao_especial": 6000,
+    "numero_escolas": 300,
+    "numero_escolas_aee": 220,
+    "numero_estudantes_aee": 4500,
+    "total_participantes": 1500,
+    "assessorias": {
+      "presenciais": 35,
+      "online": 50
+    }
+  },
+  {
+    "id": "CRE08",
+    "nome": "Blumenau",
+    "assessoria_ativa": true,
+    "publico_educacao_especial": 5500,
+    "numero_escolas": 280,
+    "numero_escolas_aee": 200,
+    "numero_estudantes_aee": 4000,
+    "total_participantes": 1300,
+    "assessorias": {
+      "presenciais": 32,
+      "online": 48
+    }
+  },
+  {
+    "id": "CRE09",
+    "nome": "Itajaí",
+    "assessoria_ativa": true,
+    "publico_educacao_especial": 4800,
+    "numero_escolas": 240,
+    "numero_escolas_aee": 170,
+    "numero_estudantes_aee": 3400,
+    "total_participantes": 1150,
+    "assessorias": {
+      "presenciais": 27,
+      "online": 43
+    }
+  },
+  {
+    "id": "CRE10",
+    "nome": "Criciúma 2",
+    "assessoria_ativa": true,
+    "publico_educacao_especial": 3800,
+    "numero_escolas": 190,
+    "numero_escolas_aee": 140,
+    "numero_estudantes_aee": 2700,
+    "total_participantes": 950,
+    "assessorias": {
+      "presenciais": 24,
+      "online": 38
+    }
+  }
+]
